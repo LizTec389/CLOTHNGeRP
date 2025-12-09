@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CLOTHNGeRP", "CLOTHNGeRP\CLOTHNGeRP.csproj", "{9F5B2D97-88CA-48ED-A07D-E8A836E0ADFC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9F5B2D97-88CA-48ED-A07D-E8A836E0ADFC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F5B2D97-88CA-48ED-A07D-E8A836E0ADFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F5B2D97-88CA-48ED-A07D-E8A836E0ADFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F5B2D97-88CA-48ED-A07D-E8A836E0ADFC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B584675F-EF55-460C-A12B-6E567A0C62CF}
+	EndGlobalSection
+EndGlobal
